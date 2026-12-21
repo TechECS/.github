@@ -29,7 +29,7 @@ En alianza estratégica con **SecureTech**, integramos soluciones de software co
 *   **Gestión Integrada de Repositorios Enterprise:** Herramientas de visualización y portales de proyectos para organizar repositorios públicos y privados por departamentos o entidades.
 *   **Integración de Seguridad (SecureTech Partnership):** Módulos, pasarelas MQTT/WebSockets y conectores de eventos orientados a subsistemas de seguridad física, electrónica y monitorización.
 *   **DevOps & Gobernanza Centralizada:** Workflows reutilizables de GitHub Actions para estandarizar la auditoría de commits y títulos de PR (Conventional Commits) a nivel de organización.
-*   **Datos Abiertos y Movilidad Urbana:** Mapas interactivos con información de la ciudad en tiempo real, como [ZaraMapa](https://www.zaramapa.es) y [Obras e Incidencias Zaragoza](https://obraseincidenciaszaragoza.es).
+*   **Datos Abiertos y Movilidad Urbana:** Mapas interactivos con información actualizada de la ciudad, como [ZaraMapa](https://www.zaramapa.es) y [Obras e Incidencias Zaragoza](https://obraseincidenciaszaragoza.es).
 *   **Automatización con IA:** GitHub Actions apoyadas en Gemini que proponen mejoras de código y normalizan mensajes de commit.
 
 ---
