@@ -29,6 +29,19 @@ En alianza estratégica con **SecureTech**, integramos soluciones de software co
 *   **Gestión Integrada de Repositorios Enterprise:** Herramientas de visualización y portales de proyectos para organizar repositorios públicos y privados por departamentos o entidades.
 *   **Integración de Seguridad (SecureTech Partnership):** Módulos, pasarelas MQTT/WebSockets y conectores de eventos orientados a subsistemas de seguridad física, electrónica y monitorización.
 *   **DevOps & Gobernanza Centralizada:** Workflows reutilizables de GitHub Actions para estandarizar la auditoría de commits y títulos de PR (Conventional Commits) a nivel de organización.
+*   **Datos Abiertos y Movilidad Urbana:** Mapas interactivos con información de la ciudad en tiempo real, como [ZaraMapa](https://www.zaramapa.es).
+*   **Automatización con IA:** GitHub Actions apoyadas en Gemini que proponen mejoras de código y normalizan mensajes de commit.
+
+---
+
+## 🗺️ ZaraMapa
+
+**[ZaraMapa](https://www.zaramapa.es)** es un mapa interactivo de Zaragoza con datos abiertos: gasolineras y precios, carga y descarga, bus y tranvía en tiempo real, Bizi, incidencias, farmacias de guardia y más. Es una web pública en funcionamiento; el código principal es privado y estos son sus repositorios abiertos:
+
+| Repositorio | Descripción | Stack / Enfoque |
+| :--- | :--- | :--- |
+| [**`zaramapa-estado`**](https://github.com/TechECS/zaramapa-estado) | [Panel de estado](https://techecs.github.io/zaramapa-estado/) que comprueba cada 5 minutos si las webs de ZaraMapa funcionan o están en modo contingencia, con historial. | JavaScript / GitHub Actions / Cloudflare Workers |
+| [**`zaramapa-marca`**](https://github.com/TechECS/zaramapa-marca) | Identidad visual (colores, temas, tipografías, iconos y logo), con validación y reparto automático al resto de repositorios. | CSS / SVG / Python / GitHub Actions |
 
 ---
 
@@ -39,6 +52,7 @@ En alianza estratégica con **SecureTech**, integramos soluciones de software co
 | [**`TechCRM_CIM`**](https://github.com/TechECS/TechCRM_CIM) | Plataforma SaaS de gestión de clientes e interacciones corporativas con interfaz MDI denso y árbol jerárquico de servicios. | Web Application / SaaS / CRM Engine |
 | [**`TechPRO`**](https://github.com/TechECS/TechPRO) | Portal web para la organización y visualización multi-departamental de repositorios GitHub enterprise (públicos y privados). | Web App / Project Management Portal |
 | [**`org-ci-workflows`**](https://github.com/TechECS/org-ci-workflows) | Colección centralizada de GitHub Actions reutilizables para automatizar la gobernanza de commits y pull requests en la org. | GitHub Actions / YAML / CI/CD Automation |
+| [**`bot-auto-improver`**](https://github.com/TechECS/bot-auto-improver) | TechBAI: GitHub Action que revisa un repositorio con Gemini y abre una PR pequeña con mejoras. Nunca hace merge. | GitHub Action / Python / Gemini |
 
 🛡️ **[TechCRA - SecureTech](https://github.com/SecureTechES/TechCRA)**
 UI Web - Operador Central Receptora de Alarmas.
